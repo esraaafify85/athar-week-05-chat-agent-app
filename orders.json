@@ -1,0 +1,7 @@
+{
+  "A1001": {"customer": "Mona Adel", "items": ["USB-C cable", "Laptop stand"], "total_egp": 1450, "status": "delivered"},
+  "A1002": {"customer": "Omar Khaled", "items": ["Wireless mouse"], "total_egp": 620, "status": "shipped"},
+  "A1003": {"customer": "Sara Ibrahim", "items": ["Mechanical keyboard", "Mouse pad"], "total_egp": 2890, "status": "processing"},
+  "A1004": {"customer": "Nour Hassan", "items": ["Webcam"], "total_egp": 1750, "status": "cancelled"},
+  "A1005": {"customer": "منى عادل", "items": ["Headphones", "USB hub"], "total_egp": 3200, "status": "shipped"}
+}
